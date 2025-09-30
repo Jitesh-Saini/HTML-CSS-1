@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header {
+  font-size: 18px;
+  height: 150px;
+  background-color: rgb(5, 26, 47);
+  color: white;
+  text-align: center;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+#para {
+  font-size: 15px;
+  font-style: italic;
+}
+
+#content {
+  height: 500px;
+}
+
+.AboutMe {
+  height: 150px;
+  font-size: 16px;
+  background-color: rgb(204, 204, 204);
+  text-align: center;
+  margin: 20px 120px 20px 120px;
+  padding-top: 25px;
+}
+.AboutMe p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.education {
+  height: 200px;
+  font-size: 16px;
+  background-color: rgba(135, 207, 235, 0.333);
+  text-align: center;
+  margin: 20px 120px 20px 120px;
+  padding-top: 25px;
+}
+
+.eduh4 {
+  background-color: white;
+  margin: 10px 300px 10px 300px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.skills {
+  height: 300px;
+  font-size: 16px;
+  background-color: rgba(233, 226, 20, 0.345);
+  text-align: center;
+  margin: 20px 120px 20px 120px;
+  padding-top: 25px;
+}
+.skills p{
+  background-color: white;
+  margin: 10px 350px 10px 350px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.projects {
+  height: 250px;
+  font-size: 16px;
+  background-color:  rgba(198, 130, 238, 0.226);
+  text-align: center;
+  margin: 20px 120px 20px 120px;
+  padding-top: 25px;
+}
+
+.projects p{
+  background-color: white;
+  margin: 10px 300px 10px 300px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.contactme{
+  height: 250px;
+  font-size: 16px;
+  background-color: rgba(134, 235, 130, 0.283);
+  text-align: center;
+  margin: 20px 120px 20px 120px;
+  padding-top: 25px;
+}
+.contactme p{
+  background-color: white;
+  margin: 10px 350px 10px 350px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+#footer{
+    height: 70px;
+    background-color: rgb(5, 26, 47);
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+}
